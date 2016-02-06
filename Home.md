@@ -7,5 +7,5 @@ TODO
  * Shared memory cache provider
  * Persistent data store provider
 * Avoid unnecessary serialization and deserialization of objects between application layers, examples
- * Web GET <- cache
- * Web POST/PUT -> cache -> persist serialized (e.g. JSON NoSQL)
+ * Web GET < cache
+ * Web POST/PUT > cache > persist serialized (e.g. JSON NoSQL)
